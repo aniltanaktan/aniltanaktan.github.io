@@ -1,118 +1,121 @@
-/**
- * Scholar Pages - primary configuration
- *
- * Start here for identity, profile, links, and page introductions.
- * Publications, CV records, projects, courses, and posts live in src/data
- * and src/content so this file stays quick to scan.
- */
+
 import { defineSiteConfig } from "./src/config/site";
 
 export const siteConfig = defineSiteConfig({
-	// Required: the four values most sites should personalize first.
-	author: "Mira Latticewell",
-	siteUrl: "https://astro-theme-scholars.pages.dev",
-	hero: {
-		headline:
-			"Fictional research on learning systems, shared archives, and humane web infrastructure.",
-		subheadline:
-			"Mira Latticewell is an entirely fictional scholar created to demonstrate this academic portfolio theme.",
-		profileImage: "/profile.svg",
-		profileAlt: "Abstract illustration representing the fictional researcher Mira Latticewell",
-		statusBadge: "Fictional demo profile",
-	},
+  author: "Anıl Tan Aktan",
+  siteUrl: "https://aniltanaktan.github.io",
 
-	// Common profile and discovery settings.
-	description:
-		"An entirely fictional academic profile demonstrating the Scholar Pages Astro theme.",
-	keywords: [
-		"synthetic learning environments",
-		"fictional archives",
-		"humane web infrastructure",
-		"academic website",
-		"demo profile",
-	],
-	// Optional social-preview overrides:
-	// language: "en",
-	// locale: "en_US",
-	// ogImage: "/social-card.png", // Prefer a 1200 × 630 raster image.
-	// ogImageAlt: "Scholar name - academic portfolio",
-	// ogImageWidth: 1200,
-	// ogImageHeight: 630,
-	affiliations: [
-		{
-			role: "Fictional Associate Professor",
-			department: "School of Imaginary Systems",
-			institution: "Northstar Commons University (fictional)",
-		},
-	],
-	researchInterests: [
-		"Synthetic Learning Environments",
-		"Speculative Interfaces",
-		"Fictional Archives",
-		"Imaginary Civic Systems",
-	],
-	socialLinks: [
-		{
-			label: "Sample repository",
-			href: "https://example.com/mira-latticewell/repository",
-			icon: "i-mdi:github",
-		},
-		{
-			label: "Sample notes",
-			href: "https://example.com/mira-latticewell/notes",
-			icon: "i-mdi:bookshelf",
-		},
-		{
-			label: "Sample archive",
-			href: "https://example.com/mira-latticewell/archive",
-			icon: "i-mdi:tag-outline",
-		},
-	],
+  hero: {
+    headline: "Computer vision and explainable, efficient deep learning",
+    subheadline: "I recently completed my MSc in Computer Science and Engineering at Sabancı University, where I continue to work on various research projects. My research focuses on computer vision, deep learning architectures, and explainable and efficient AI, with particular interests in multimodal learning and visual representation learning.",
+    profileImage: "/profile.png",
+    profileAlt: "Anıl Tan Aktan — initials placeholder",
+  },
 
-	// Footer display: links are hidden by default for a quieter academic layout.
-	footer: {
-		showProfileLinks: false, // Set true to show the social links above in the footer.
-		showAuthor: true, // Set false to show the copyright line without the author name.
-	},
+  description: "Anıl Tan Aktan — researcher at Sabancı University focusing on computer vision, deep learning architectures, explainable AI, and efficient AI.",
 
-	// Optional: omit any entry to use the concise academic default copy.
-	pageTitles: {
-		about: {
-			description:
-				"A fictional academic background created solely to demonstrate profile, experience, service, and award layouts.",
-		},
-		researches: {
-			description:
-				"Fictional publications attributed to Mira Latticewell for demonstrating scholarly records and citation tools.",
-		},
-		projects: {
-			description:
-				"Fictional research tools and imaginary infrastructure projects created for this theme demo.",
-		},
-		teaching: {
-			description:
-				"Fictional courses showing how teaching records, terms, and materials appear in the theme.",
-		},
-		posts: {
-			description:
-				"Fictional notes from the Mira Latticewell demo profile.",
-		},
-	},
+  keywords: [
+    "Anıl Tan Aktan",
+    "Anil Tan Aktan",
+    "Sabancı University",
+    "Computer Vision",
+    "Deep Learning",
+    "Deep Learning Architectures",
+    "Explainable AI",
+    "Efficient AI",
+    "Trustworthy AI",
+    "Multimodal Learning",
+    "Vision-Language Models",
+    "Representation Learning",
+    "Medical Image Analysis",
+    "Skin Lesion Classification",
+    "DermaNet",
+    "Concept-Based Learning",
+  ],
 
-	// Homepage composition: switch off any block you do not want to display.
-	homeBlocks: {
-		hero: { enabled: true },
-		showcase: {
-			enabled: true,
-			title: "Fictional Initiatives",
-			description: "Imaginary systems and prototype research infrastructure",
-		},
-		publications: {
-			enabled: true,
-			description: "Selected fictional publications",
-		},
-		posts: { enabled: true, description: "Notes from a fictional practice" },
-	},
+  affiliations: [
+    {
+      role: "Researcher",
+      department: "Computer Science and Engineering",
+      institution: "Sabancı University",
+    },
+  ],
+
+  researchInterests: [
+    "Computer Vision",
+    "Deep Learning Architectures",
+    "Explainable & Trustworthy AI",
+    "Efficient AI",
+    "Multimodal Learning",
+    "Representation Learning",
+  ],
+
+  navLinks: [
+    { href: "/about", label: "About" },
+    { href: "/researches", label: "Publications" },
+    { href: "/projects", label: "Projects" },
+    { href: "/teaching", label: "Teaching" },
+  ],
+
+  socialLinks: [
+    {
+      label: "Google Scholar",
+      href: "https://scholar.google.com/citations?user=3yWkk_MAAAAJ&hl=en",
+      icon: "i-mdi:school",
+    },
+    {
+      label: "GitHub",
+      href: "https://github.com/aniltanaktan",
+      icon: "i-mdi:github",
+    },
+    {
+      label: "Email",
+      href: "mailto:tan.aktan@sabanciuniv.edu",
+      icon: "i-mdi:email-outline",
+    },
+  ],
+
+  footer: {
+    showProfileLinks: true,
+    showAuthor: true,
+  },
+
+  pageTitles: {
+    about: {
+      description: "My academic background, research experience, and academic service.",
+    },
+    researches: {
+      description: "Publications in computer vision, deep learning, and artificial intelligence.",
+    },
+    projects: {
+      description: "Selected research and engineering projects in computer vision and deep learning.",
+    },
+    teaching: {
+      description: "Teaching and mentoring experience at Sabancı University.",
+    },
+    posts: {
+      description: "Research notes and academic updates.",
+    },
+  },
+
+  homeBlocks: {
+    hero: {
+      enabled: true,
+    },
+    showcase: {
+      enabled: true,
+      title: "Selected Research Projects",
+      description: "Research and open-source implementations",
+    },
+    publications: {
+      enabled: true,
+      title: "Selected Publications",
+      description: "Recent peer-reviewed research",
+    },
+    posts: {
+      enabled: false,
+    },
+  },
 });
 
 export default siteConfig;

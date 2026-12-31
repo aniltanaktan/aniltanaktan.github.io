@@ -67,12 +67,12 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
   description={siteConfig.hero.subheadline}
   schemaType="ProfilePage"
 >
-  <div class="space-y-12 pb-2 sm:space-y-16 sm:pb-4">
+  <div class="space-y-8 pb-2 sm:space-y-10 sm:pb-4">
     {showHero && (
-      <section class="relative border-b border-paper-300/90 pb-9 pt-3 dark:border-ink-700 sm:pb-12 sm:pt-6">
-      <div class="relative grid gap-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start lg:gap-x-14">
+      <section class="relative border-b border-paper-300/90 pb-6 pt-3 dark:border-ink-700 sm:pb-8 sm:pt-4">
+      <div class="relative grid gap-4 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start lg:gap-x-14">
         <div class="min-w-0 lg:col-start-1 lg:row-start-1">
-          <h1 class="max-w-4xl font-heading text-[clamp(2.5rem,6vw,4.5rem)] font-semibold leading-[1] tracking-[-0.035em] text-ink-950 dark:text-paper-50">
+          <h1 class="max-w-4xl font-heading text-[clamp(2.25rem,5vw,3.5rem)] font-semibold leading-[1] tracking-[-0.035em] text-ink-950 dark:text-paper-50">
             {about.name}
           </h1>
 
@@ -131,7 +131,7 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
 		  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
             {showPublications && selectedPapers.length > 0 && (
               <a href="#selected-publications" class="action-link px-0">
-                Selected work
+                Selected publications
                 <span class="i-ph-arrow-down text-base" aria-hidden="true"></span>
               </a>
             )}
@@ -174,12 +174,33 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
       </section>
     )}
 
+    {showPublications && selectedPapers.length > 0 && (
+      <section class="content-section" aria-labelledby="selected-publications">
+      <div class="mb-4 flex flex-col gap-3 border-b border-paper-300/90 pb-4 dark:border-ink-700 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 id="selected-publications" class="section-heading">
+            {siteConfig.homeBlocks.publications.title}
+          </h2>
+          {siteConfig.homeBlocks.publications.description && (
+            <p class="mt-1 text-sm text-ink-600 dark:text-paper-300">{siteConfig.homeBlocks.publications.description}</p>
+          )}
+        </div>
+        <a href="/researches" class="action-link self-start px-0 sm:self-auto">
+          Browse all publications
+          <span class="i-ph-arrow-right text-base" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <PublicationList papers={selectedPapers} />
+      </section>
+    )}
+
     {showShowcase && featuredProject && (
       <section class="content-section" aria-labelledby="featured-initiatives">
         <div class="mb-5 flex flex-col gap-3 border-b border-paper-300/90 pb-4 dark:border-ink-700 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 id="featured-initiatives" class="section-heading">
-              {siteConfig.homeBlocks.showcase?.title || "Featured Initiatives"}
+              {siteConfig.homeBlocks.showcase?.title || "Featured Projects"}
             </h2>
             {siteConfig.homeBlocks.showcase?.description && (
               <p class="mt-1 text-sm text-ink-600 dark:text-paper-300">
@@ -199,7 +220,7 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
               <div class="flex flex-wrap items-center gap-2 mb-3.5">
                 <span class="chip-accent text-[11px]">
                   <span class="i-mdi:star text-xs" aria-hidden="true" />
-                  Featured Initiative
+                  Featured Project
                 </span>
                 <span class={featuredProject.data.status === "active" ? "chip-status-active" : "chip-status-past"}>
                   {featuredProject.data.status}
@@ -252,7 +273,7 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
                 ))}
               </div>
               <a href={`/projects/${featuredProject.id}`} class="action-link text-xs font-semibold px-0">
-                <span>View initiative</span>
+                <span>View project</span>
                 <span class="i-mdi:arrow-right text-sm transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true"></span>
               </a>
             </div>
@@ -294,27 +315,6 @@ const profileAlt = siteConfig.hero.profileAlt || about.name;
             </article>
           )}
         </div>
-      </section>
-    )}
-
-    {showPublications && selectedPapers.length > 0 && (
-      <section class="content-section" aria-labelledby="selected-publications">
-      <div class="mb-4 flex flex-col gap-3 border-b border-paper-300/90 pb-4 dark:border-ink-700 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h2 id="selected-publications" class="section-heading">
-            {siteConfig.homeBlocks.publications.title}
-          </h2>
-          {siteConfig.homeBlocks.publications.description && (
-            <p class="mt-1 text-sm text-ink-600 dark:text-paper-300">{siteConfig.homeBlocks.publications.description}</p>
-          )}
-        </div>
-        <a href="/researches" class="action-link self-start px-0 sm:self-auto">
-          Browse all publications
-          <span class="i-ph-arrow-right text-base" aria-hidden="true"></span>
-        </a>
-      </div>
-
-      <PublicationList papers={selectedPapers} />
       </section>
     )}
 

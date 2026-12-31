@@ -1,0 +1,14 @@
+
+{
+  "aktan2026dermanet": {
+    "code": "https://github.com/aniltanaktan/DermaNet",
+    "project": "/projects/dermanet"
+  },
+  "oguz2026metadata": {},
+  "sen2026ema": {},
+  "aktan2025comparison": {
+    "code": "https://github.com/aniltanaktan/ISIC2019-Skin-Lesion-Classification-Ensemble",
+    "project": "/projects/isic2019-ensemble",
+    "doi": "https://doi.org/10.1109/TIPTEKNO68206.2025.11270128"
+  }
+}

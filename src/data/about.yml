@@ -1,69 +1,85 @@
-# Edit the /about records here; edit its page title and introduction in site.config.ts.
-# Delete a top-level list (or set it to []) to hide that block. Empty sections stay hidden.
-# Keep every field shown in profile, experience, education, and structured service records.
 
 profile:
   - label: Current Role
-    value: Fictional Associate Professor, School of Imaginary Systems
-  - label: Research Areas
-    value: Synthetic learning environments, fictional archives, speculative interfaces
-  - label: Education
-    value: Ph.D., Speculative Informatics, 2021 (fictional)
+    value: Researcher in Computer Science and Engineering, Sabancı University
 
+  - label: Research Interests
+    value: Computer vision, deep learning architectures, explainable and trustworthy AI, efficient AI, multimodal learning, and representation learning
+
+  - label: Academic Background
+    value: "MSc in Computer Science and Engineering (3.96/4.00); BSc in Electrical and Electronics Engineering"
 
 experience:
-  - role: Fictional Associate Professor
-    organization: Northstar Commons University (fictional)
-    period: 2022 - Present
+  - role: Researcher
+    organization: Sabancı University
+    period: Present
     bullets:
-      - Leads the imaginary Learning Constellations Lab using synthetic classroom data.
-      - Teaches fictional seminars on humane systems and reproducible demo workflows.
-      - Coordinates a simulated working group on shared archive governance.
-  - role: Research Designer
-    organization: Lantern Civic Studio (fictional)
-    period: 2019 - 2022
+      - Conducting research in computer vision and deep learning, with an emphasis on explainable and efficient AI.
+      - Exploring neural network architectures, multimodal learning, and visual representation learning.
+
+  - role: MSc Researcher
+    organization: Sabancı University
+    period: 2024 - 2026
     bullets:
-      - Designed prototype dashboards for invented community partners.
-      - Developed fictional methods for studying knowledge exchange in simulated communities.
+      - Conducted research as part of a TÜBİTAK-funded international collaboration with the University of Sfax.
+      - Developed DermaNet, a multimodal deep learning framework supporting paired and single-view image classification.
+      - Investigated multi-level feature aggregation, feature-level fusion, and hierarchical classification.
+      - Developed explainability methods combining concept prediction, similar-case retrieval, HiResCAM visualizations, and uncertainty assessment.
+      - Explored medical vision-language models and self-supervised representation learning.
+
+  - role: BSc Graduation Project Researcher
+    organization: Bilkent University / INFINIA Ltd.
+    period: 2023 - 2024
+    bullets:
+      - Developed a low-cost stereo vision system for real-time body tracking, 3D pose estimation, and depth estimation on Raspberry Pi 5.
+      - Optimized the inference pipeline under computational constraints using Python, OpenCV, OpenVINO, and YOLO.
+
+  - role: Electro-Optics Production Intern
+    organization: ASELSAN
+    period: July - August 2023
+    bullets:
+      - Supported production testing in the electro-optics production unit.
+
+  - role: Computer Vision Intern
+    organization: Kuartis
+    period: July - August 2022
+    bullets:
+      - Developed and optimized a panorama stitching pipeline using Python and OpenCV.
 
 education:
-  - degree: Ph.D., Speculative Informatics
-    institution: Northstar Commons University (fictional)
-    year: 2021
-  - degree: M.S., Synthetic Learning Sciences
-    institution: Lumenfield Institute (fictional)
-    year: 2016
-  - degree: B.S., Imaginary Computing
-    institution: Moonbridge College (fictional)
-    year: 2014
+  - degree: MSc in Computer Science and Engineering
+    institution: Sabancı University
+    year: "2024 - January 2027 | GPA: 3.96/4.00"
+
+  - degree: BSc in Electrical and Electronics Engineering
+    institution: Bilkent University
+    year: 2020 - 2024
 
 service:
-  - role: Program Chair
-    organization: Symposium on Shared Signals (fictional)
-    period: 2023 - 2024
-  - Editorial Board - Journal of Imaginary Learning Systems (fictional)
-  - Organizer - Synthetic Archives Workshop (fictional)
+  - role: Conference Reviewer
+    organization: Signal Processing and Communications Applications Conference (SIU)
+    period: "2025 - 2026"
 
-# The first custom section sits beside Service on wide screens; later sections follow below.
-# An item may be plain text or a detailed record; add a title when it needs a heading.
 sections:
-  - title: Awards
+  - title: Scholarships and Research Funding
     icon: i-mdi:trophy-award
     items:
-      - title: Imaginary Research Communication Prize
-        subtitle: Fictional Commons Computing Symposium 2023
-        date: 2023
-        description: For the fictional paper "Gentle Signals in Simulated Learning Commons"
-        badges:
-          - Fictional award
-          - Demo record
-        highlights:
-          - Demonstrates how a highlighted award description appears on the page.
-        # link: https://example.com
-        # links:
-        #   - label: Related record
-        #     href: https://example.com
-        #     icon: i-mdi:open-in-new
-      - title: Northstar Graduate Demo Fellowship
-        date: 2016 - 2021
-      - Demo Academic Distinction, Moonbridge College (2010-2014)
+      - title: TÜBİTAK MSc Research Scholarship
+        date: 2024 - 2026
+
+      - title: Sabancı University Graduate Scholarship
+        date: 2024 - 2026
+        description: Tuition waiver and stipend.
+
+      - title: TÜBİTAK Undergraduate Graduation Project Support
+        date: 2023 - 2024
+
+  - title: Technical Skills
+    icon: i-mdi:code-tags
+    items:
+      - "Deep Learning: PyTorch, TensorFlow, scikit-learn"
+      - "Computer Vision: OpenCV, YOLO, OpenVINO"
+      - "Programming: Python, C, SQL, VHDL"
+      - "Scientific Computing: NumPy, Pandas, Matplotlib"
+      - "Computing and Development: CUDA, Linux, HPC, Git, Jupyter"
+      - "Scientific Writing: LaTeX"
